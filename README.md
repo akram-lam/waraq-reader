@@ -4,6 +4,8 @@
 
 Waraq is a small, native-feeling Markdown reader built with **Tauri v2**, **Rust**, and **React**. It opens `.md` / `.markdown` files instantly, renders GitHub-flavoured Markdown and Obsidian-style callouts faithfully, and keeps your tabs, scroll positions, and unsaved drafts safe across restarts. The Quick-Edit plugin is completely optional and stays out of the way until you enable it.
 
+<img width="1376" height="768" alt="تطبيق ورق" src="https://github.com/user-attachments/assets/7bb0e720-95ab-49cd-ac8a-e856ffa1ca3f" />
+
 ---
 
 ## Part I — For Users
