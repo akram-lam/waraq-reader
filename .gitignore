@@ -1,0 +1,33 @@
+# Dependencies and package manager output
+node_modules/
+.pnpm-store/
+yarn-error.log
+
+# Web build output
+dist/
+.vite/
+*.local
+
+# Tauri / Rust build output
+src-tauri/target/
+src-tauri/WixTools/
+# src-tauri/gen/schemas is intentionally tracked: capabilities/default.json
+# references it for IDE validation, and the CLI refreshes it on dev/build.
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Incremental TypeScript caches
+*.tsbuildinfo
+
+# Logs and editor / OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo

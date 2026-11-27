@@ -1,0 +1,31 @@
+[package]
+name = "waraq-reader"
+version = "1.0.0"
+description = "Waraq — a calm, stable Markdown reader"
+edition = "2024"
+rust-version = "1.91"
+
+[lib]
+name = "waraq_reader_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["protocol-asset"] }
+tauri-plugin-single-instance = "2"
+tauri-plugin-dialog = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+notify = "9"
+
+# Release profile: smallest installer/binary and a single codegen unit so LTO
+# can inline across the whole crate graph. Startup is dominated by WebView2;
+# opt-level "z" trims the native host without hurting perceived launch time.
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
